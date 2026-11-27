@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.devprovil3"
+    namespace = "com.example.devprofil3"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.devprovil3"
+        applicationId = "com.example.devprofil3"
         minSdk = 29
         targetSdk = 37
         versionCode = 1
@@ -46,6 +46,7 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation("androidx.compose.material:material-icons-core")
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
